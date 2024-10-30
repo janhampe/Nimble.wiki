@@ -8,3 +8,4 @@
 * How can we reproduce the Azure Tables benchmarks?
 * Are our ideas about the right
 * How many ideas do we have to implement/can we choose which ones to implement
+* Latex template for Paper
